@@ -1,0 +1,1 @@
+# GOAL:To bulid a mynta_clone using Database (MySQL) and python with frame work Django and for frontend HTML,CSS,JAVASCRIPT
